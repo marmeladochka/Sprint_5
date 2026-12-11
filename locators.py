@@ -1,0 +1,23 @@
+from selenium.webdriver.common.by import By
+
+class Locators:
+    NAME_INPUT = (By.XPATH, "//label[text()='Имя']/following-sibling::input")
+    EMAIL_INPUT = (By.XPATH, "//label[text()='Email']/following-sibling::input")
+    PASSWORD_INPUT = (By.XPATH, "//label[text()='Пароль']/following-sibling::input")
+    LOGIN_BUTTON_MAIN = (By.XPATH, "//button[text()='Войти в аккаунт']")
+    LOGIN_BUTTON_FORM = (By.XPATH, "//button[text()='Войти']")
+    REGISTER_BUTTON = (By.XPATH, "//button[text()='Зарегистрироваться']")
+    LOGOUT_BUTTON = (By.XPATH, "//button[text()='Выход']")
+    PERSONAL_ACCOUNT_LINK = (By.XPATH, "//p[text()='Личный Кабинет']")
+    CONSTRUCTOR_LINK = (By.XPATH, "//p[text()='Конструктор']")
+    LOGO = (By.CSS_SELECTOR, "a[href='/']")
+    LOGIN_LINK_ON_REGISTER = (By.XPATH, "//a[text()='Войти']")
+    FORGOT_PASSWORD_LINK = (By.XPATH, "//a[text()='Восстановить пароль']")
+    LOGIN_LINK_ON_FORGOT = (By.XPATH, "//a[text()='Войти']")
+    BUNS_TAB = (By.XPATH, "//span[text()='Булки']")
+    SAUCES_TAB = (By.XPATH, "//span[text()='Соусы']")
+    FILLINGS_TAB = (By.XPATH, "//span[text()='Начинки']")
+    ACTIVE_BUNS_TAB = (By.XPATH, "//div[contains(@class, 'tab_tab_type_current') and .//span[text()='Булки']]")
+    ACTIVE_SAUCES_TAB = (By.XPATH, "//div[contains(@class, 'tab_tab_type_current') and .//span[text()='Соусы']]")
+    ACTIVE_FILLINGS_TAB = (By.XPATH, "//div[contains(@class, 'tab_tab_type_current') and .//span[text()='Начинки']]")
+    ERROR_INVALID_PASSWORD = (By.XPATH, "//p[text()='Некорректный пароль']")
